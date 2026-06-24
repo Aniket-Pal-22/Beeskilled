@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">MyPortfolio</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+   <main>
+        
+        <section id="about" class="section">
+            <div class="container about-content">
+               <img src="images/profile.jpg" alt="Profile Picture" class="profile-img">
+                <div>
+                    <h1>Aniket Kumar Pal</h1>
+                    <p>Hello! I am a Computer Science and Engineering student focused on building clean, responsive applications, mastering full-stack web development, and practice-driven problem-solving.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <div class="container">
+                <h2>Education</h2>
+                <div class="education-card">
+                    <h3>Bachelor of Technology (B.Tech)</h3>
+                    <p>Computer Science and Engineering</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <h3>Web Application Development</h3>
+                        <p>Building intuitive, interactive layouts using frontend semantic styling and responsive grids.</p>
+                    </div>
+                    <div class="project-card">
+                        <h3>Technical System Tools</h3>
+                        <p>Designing structures that implement modular logic and smooth user interaction workflows.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+    <div class="container">
+        <h2>Contact Me</h2>
+        <p>I would love to connect! Fill out the form below to get in touch.</p>
+        
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" placeholder="Enter your name">
+                <small class="error-msg" id="nameError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address:</label>
+                <input type="text" id="email" placeholder="Enter your email">
+                <small class="error-msg" id="emailError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message:</label>
+                <textarea id="message" rows="4" placeholder="Your message..."></textarea>
+                <small class="error-msg" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="submit-btn">Send Message</button>
+            <div id="successMsg" class="success-msg"></div>
+        </form>
+    </div>
+</section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
