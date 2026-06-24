@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React and Vite",
+    "category": "Frontend",
+    "summary": "Learn how to configure your workspace, create modular components, and build interactive frontend architectures cleanly."
+  },
+  {
+    "id": 2,
+    "title": "Mastering CSS Flexbox and Grid Layouts",
+    "category": "Design",
+    "summary": "Deep dive into building fully responsive, mobile-first layouts without breaking document flows or breaking your alignment."
+  },
+  {
+    "id": 3,
+    "title": "Understanding JavaScript ES6 Arrow Functions",
+    "category": "JavaScript",
+    "summary": "A clear guide into scopes, context binding, and writing concise logic using modern syntax standards."
+  },
+  {
+    "id": 4,
+    "title": "Why State Management Matters in Full Stack",
+    "category": "Frontend",
+    "summary": "Exploring tracking state changes in single page applications and structuring data updates logically."
+  }
+]
